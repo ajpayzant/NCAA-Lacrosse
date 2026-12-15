@@ -4,7 +4,7 @@ Division I men's lacrosse, built like the PLL and NLL tools. It has two Streamli
 
 | App | Run | Port |
 |---|---|---|
-| Projections: games, props, lineups, season sims, NCAA tournament odds | `streamlit run projections_app.py` | 8720 |
+| Projections: games, props, lineups, season sims, NCAA tournament odds | `streamlit run projections_app.py --server.port 8720` | 8720 |
 | Analytics: league, team and player stats and history, PAR ratings | `streamlit run analytics_app.py --server.port 8730` | 8730 |
 
 `run_apps.bat` starts both.

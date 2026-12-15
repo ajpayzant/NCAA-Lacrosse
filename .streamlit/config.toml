@@ -28,5 +28,5 @@ dataframeHeaderBackgroundColor = "#1d2026"
 [theme.dark.sidebar]
 backgroundColor = "#1a1c21"
 [server]
-port = 8720            # Projections; Analytics runs on 8730 (run_apps.bat)
+# no port here: Streamlit Cloud picks its own. Locally run_apps.bat sets 8720 / 8730.
 headless = true
