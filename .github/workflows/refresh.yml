@@ -1,0 +1,65 @@
+name: NCAA lacrosse data + projections refresh
+
+# Pulls new ncaa.com scoreboards / box scores / play-by-play, rebuilds the lake, rosters, schedule and projections,
+# then commits data/lake + data/prematch so Streamlit Cloud redeploys with fresh numbers.
+#   - automatic: every 3 hours from February through early June, daily otherwise
+#   - manual:    Actions tab -> "NCAA lacrosse data + projections refresh" -> Run workflow
+# data/raw (~700 MB of cached JSON, git-ignored) lives in the Actions cache. The first run seeds it from the
+# "raw-archive" release asset (raw.tar.gz), made locally with:  tar czf raw.tar.gz data/raw
+on:
+  schedule:
+    - cron: '23 */3 * 2-5 *'
+    - cron: '23 12 * 1,6-12 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ncaa-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GIST_ID: ${{ secrets.GIST_ID }}
+      GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore raw cache
+        id: raw
+        uses: actions/cache/restore@v4
+        with:
+          path: data/raw
+          key: ncaa-raw-${{ github.run_id }}
+          restore-keys: ncaa-raw-
+      - name: Seed raw cache from release
+        if: steps.raw.outputs.cache-matched-key == ''
+        run: |
+          gh release download raw-archive -p raw.tar.gz -D /tmp
+          tar xzf /tmp/raw.tar.gz
+      - name: Refresh
+        run: python -m ncaa.refresh
+      - name: Save raw cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/raw
+          key: ncaa-raw-${{ github.run_id }}
+      - name: Commit data
+        run: |
+          git config user.name "ncaa-refresh-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/lake data/prematch
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data refresh $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase -q || true
+          git push

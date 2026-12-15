@@ -1,0 +1,546 @@
+{
+"syracuse": {
+"espn_id": "183",
+"abbr": "SYR",
+"color": "#1A3E86",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+"name": "Syracuse Orange"
+},
+"boston-u": {
+"espn_id": "104",
+"abbr": "BU",
+"color": "#cc0000",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png",
+"name": "Boston University Terriers"
+},
+"marist": {
+"espn_id": "2368",
+"abbr": "MRST",
+"color": "#e53730",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
+"name": "Marist Red Foxes"
+},
+"vermont": {
+"espn_id": "261",
+"abbr": "UVM",
+"color": "#204631",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
+"name": "Vermont Catamounts"
+},
+"georgetown": {
+"espn_id": "46",
+"abbr": "GTWN",
+"color": "#38427a",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png",
+"name": "Georgetown Hoyas"
+},
+"loyola-maryland": {
+"espn_id": "2352",
+"abbr": "L-MD",
+"color": "#76a7a0",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
+"name": "Loyola Maryland Greyhounds"
+},
+"massachusetts": {
+"espn_id": "113",
+"abbr": "MASS",
+"color": "#ac0d1e",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png",
+"name": "Massachusetts MInutewomen"
+},
+"army": {
+"espn_id": "349",
+"abbr": "ARMY",
+"color": "#ce9c00",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+"name": "Army Black Knights"
+},
+"njit": {
+"espn_id": "2885",
+"abbr": "NJIT",
+"color": "#555555",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2885.png",
+"name": "NJIT Highlanders"
+},
+"st-johns-ny": {
+"espn_id": "2599",
+"abbr": "SJU",
+"color": "#e24552",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
+"name": "St. John's Red Storm"
+},
+"ohio-st": {
+"espn_id": "194",
+"abbr": "OSU",
+"color": "#de3129",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+"name": "Ohio State Buckeyes"
+},
+"bryant": {
+"espn_id": "2803",
+"abbr": "BRY",
+"color": "#555555",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
+"name": "Bryant Bulldogs"
+},
+"duke": {
+"espn_id": "150",
+"abbr": "DUKE",
+"color": "#004a7b",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+"name": "Duke Blue Devils"
+},
+"richmond": {
+"espn_id": "257",
+"abbr": "RICH",
+"color": "#004371",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/257.png",
+"name": "Richmond Spiders"
+},
+"binghamton": {
+"espn_id": "2066",
+"abbr": "BING",
+"color": "#00614A",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
+"name": "Binghamton Bearcats"
+},
+"st-bonaventure": {
+"espn_id": "179",
+"abbr": "SBU",
+"color": "#712A1B",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/179.png",
+"name": "St. Bonaventure Bonnies"
+},
+"umass-lowell": {
+"espn_id": "2349",
+"abbr": "UML",
+"color": "#555555",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2349.png",
+"name": "UMass Lowell River Hawks"
+},
+"robert-morris": {
+"espn_id": "2523",
+"abbr": "RMU",
+"color": "#3d4262",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
+"name": "Robert Morris Colonials"
+},
+"johns-hopkins": {
+"espn_id": "118",
+"abbr": "JHU",
+"color": "#555555",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/118.png",
+"name": "Johns Hopkins Blue Jays"
+},
+"quinnipiac": {
+"espn_id": "2514",
+"abbr": "QUIN",
+"color": "#002162",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
+"name": "Quinnipiac Bobcats"
+},
+"brown": {
+"espn_id": "225",
+"abbr": "BRWN",
+"color": "#54413a",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
+"name": "Brown Bears"
+},
+"lehigh": {
+"espn_id": "2329",
+"abbr": "LEH",
+"color": "#6c2b2a",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2329.png",
+"name": "Lehigh Mountain Hawks"
+},
+"siena": {
+"espn_id": "2561",
+"abbr": "SIE",
+"color": "#006953",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
+"name": "Siena Saints"
+},
+"queens-nc": {
+"espn_id": "2511",
+"abbr": "QUC",
+"color": "#555555",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2511.png",
+"name": "Queens University Royals"
+},
+"merrimack": {
+"espn_id": "2771",
+"abbr": "MRMK",
+"color": "#555555",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+"name": "Merrimack Warriors"
+},
+"jacksonville": {
+"espn_id": "294",
+"abbr": "JAX",
+"color": "#008568",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/294.png",
+"name": "Jacksonville Dolphins"
+},
+"penn": {
+"espn_id": "219",
+"abbr": "PENN",
+"color": "#B10021",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png",
+"name": "Pennsylvania Quakers"
+},
+"lafayette": {
+"espn_id": "322",
+"abbr": "LAF",
+"color": "#790000",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
+"name": "Lafayette Leopards"
+},
+"dartmouth": {
+"espn_id": "159",
+"abbr": "DART",
+"color": "#005730",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
+"name": "Dartmouth Big Green"
+},
+"cleveland-st": {
+"espn_id": "325",
+"abbr": "CLE",
+"color": "#006633",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png",
+"name": "Cleveland State Vikings"
+},
+"le-moyne": {
+"espn_id": "2330",
+"abbr": "LEM",
+"color": "#555555",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
+"name": "Le Moyne Dolphins"
+},
+"hobart": {
+"espn_id": "174",
+"abbr": "HBRT",
+"color": "#555555",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/174.png",
+"name": "Hobart Statesmen"
+},
+"yale": {
+"espn_id": "43",
+"abbr": "YALE",
+"color": "#004a81",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
+"name": "Yale Bulldogs"
+},
+"michigan": {
+"espn_id": "130",
+"abbr": "MICH",
+"color": "#292942",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+"name": "Michigan Wolverines"
+},
+"penn-st": {
+"espn_id": "213",
+"abbr": "PSU",
+"color": "#29294a",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+"name": "Penn State Nittany Lions"
+},
+"princeton": {
+"espn_id": "163",
+"abbr": "PRIN",
+"color": "#ff9408",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/163.png",
+"name": "Princeton Tigers"
+},
+"cornell": {
+"espn_id": "172",
+"abbr": "COR",
+"color": "#d60027",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+"name": "Cornell Big Red"
+},
+"providence": {
+"espn_id": "2507",
+"abbr": "PROV",
+"color": "#000000",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
+"name": "Providence Friars"
+},
+"iona": {
+"espn_id": "314",
+"abbr": "IONA",
+"color": "#8c001a",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",
+"name": "Iona Gaels"
+},
+"air-force": {
+"espn_id": "2005",
+"abbr": "AF",
+"color": "#004a7b",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+"name": "Air Force Falcons"
+},
+"delaware": {
+"espn_id": "48",
+"abbr": "DEL",
+"color": "#285998",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
+"name": "Delaware Fightin' Blue Hens"
+},
+"saint-josephs": {
+"espn_id": "2603",
+"abbr": "JOES",
+"color": "#BB003A",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png",
+"name": "Saint Joseph's Hawks"
+},
+"villanova": {
+"espn_id": "222",
+"abbr": "VILL",
+"color": "#006699",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/222.png",
+"name": "Villanova Wildcats"
+},
+"drexel": {
+"espn_id": "2182",
+"abbr": "DREX",
+"color": "#020260",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png",
+"name": "Drexel Dragons"
+},
+"mercer": {
+"espn_id": "2382",
+"abbr": "MER",
+"color": "#ff7f29",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png",
+"name": "Mercer Bears"
+},
+"bellarmine": {
+"espn_id": "91",
+"abbr": "BELL",
+"color": "#555555",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/91.png",
+"name": "Bellarmine Knights"
+},
+"notre-dame": {
+"espn_id": "87",
+"abbr": "ND",
+"color": "#313a98",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+"name": "Notre Dame Fighting Irish"
+},
+"mercyhurst": {
+"espn_id": "2385",
+"abbr": "MERC",
+"color": "#555555",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png",
+"name": "Mercyhurst Lakers"
+},
+"denver": {
+"espn_id": "2172",
+"abbr": "DEN",
+"color": "#9c143d",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
+"name": "Denver Pioneers"
+},
+"maryland": {
+"espn_id": "120",
+"abbr": "MD",
+"color": "#d60039",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png",
+"name": "Maryland Terrapins"
+},
+"high-point": {
+"espn_id": "2272",
+"abbr": "HPU",
+"color": "#b0b7bc",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png",
+"name": "High Point Panthers"
+},
+"albany-ny": {
+"espn_id": "399",
+"abbr": "UALB",
+"color": "#56438E",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png",
+"name": "UAlbany Great Danes"
+},
+"harvard": {
+"espn_id": "108",
+"abbr": "HARV",
+"color": "#990000",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/108.png",
+"name": "Harvard Crimson"
+},
+"north-carolina": {
+"espn_id": "153",
+"abbr": "UNC",
+"color": "#002942",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+"name": "North Carolina Tar Heels"
+},
+"navy": {
+"espn_id": "2426",
+"abbr": "NAVY",
+"color": "#0f1021",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+"name": "Navy Midshipmen"
+},
+"stony-brook": {
+"espn_id": "2619",
+"abbr": "STBK",
+"color": "#003559",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
+"name": "Stony Brook Seawolves"
+},
+"bucknell": {
+"espn_id": "2083",
+"abbr": "BUCK",
+"color": "#000060",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png",
+"name": "Bucknell Bison"
+},
+"long-island": {
+"espn_id": "2341",
+"abbr": "LIU",
+"color": "#000000",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2341.png",
+"name": "Long Island University Sharks"
+},
+"fairfield": {
+"espn_id": "2217",
+"abbr": "FAIR",
+"color": "#000000",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
+"name": "Fairfield Stags"
+},
+"rutgers": {
+"espn_id": "164",
+"abbr": "RUTG",
+"color": "#000000",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/164.png",
+"name": "Rutgers Scarlet Knights"
+},
+"hofstra": {
+"espn_id": "2275",
+"abbr": "HOF",
+"color": "#27297c",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2275.png",
+"name": "Hofstra Pride"
+},
+"umbc": {
+"espn_id": "2378",
+"abbr": "UMBC",
+"color": "#000000",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2378.png",
+"name": "UMBC Retrievers"
+},
+"holy-cross": {
+"espn_id": "107",
+"abbr": "HC",
+"color": "#0a0a0a",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
+"name": "Holy Cross Crusaders"
+},
+"hampton": {
+"espn_id": "2261",
+"abbr": "HAMP",
+"color": "#0067AC",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2261.png",
+"name": "Hampton Pirates"
+},
+"colgate": {
+"espn_id": "2142",
+"abbr": "COLG",
+"color": "#910028",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png",
+"name": "Colgate Raiders"
+},
+"virginia": {
+"espn_id": "258",
+"abbr": "UVA",
+"color": "#000066",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+"name": "Virginia Cavaliers"
+},
+"marquette": {
+"espn_id": "269",
+"abbr": "MARQ",
+"color": "#083963",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
+"name": "Marquette Golden Eagles"
+},
+"mt-st-marys": {
+"espn_id": "116",
+"abbr": "MSM",
+"color": "#001259",
+"alt": "#cccccc",
+"logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
+"name": "Mount St. Mary's Mountaineers"
+}
+}

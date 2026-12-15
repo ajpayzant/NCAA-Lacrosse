@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/raw/
+data/cache/
+.streamlit/secrets.toml
+*.log
+.venv/
+data/overrides/
+archive/raw/
+research/results/*.parquet
+!research/results/season_backtest.parquet
